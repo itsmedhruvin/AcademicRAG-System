@@ -85,7 +85,7 @@ The system ensures the best agent is always chosen.
 
 ## Step 1 — Clone the Repository
 ```bash
-git clone <https://github.com/Shardy2907/AcademicRagSystem.git>
+git clone <https://github.com/itsmedhruvin/AcademicRAG-System.git>
 cd <AcademicRagSystem>
 ```
 
